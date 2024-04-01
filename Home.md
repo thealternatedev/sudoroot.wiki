@@ -7,3 +7,7 @@
 <p align="center">
 Interactive operating system in terminal using nodejs with memfs.
 </p>
+
+<p align="center">
+This is the documentation of SudoRoot. You can go to the second page to get started.
+</p>
